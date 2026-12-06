@@ -1,0 +1,15 @@
+# Local database credentials
+includes/db.php
+
+# Test and helper files
+test_db.php
+hash.php
+
+# Uploaded book covers (add sample images if you want a demo)
+images/*
+!images/.gitkeep
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db

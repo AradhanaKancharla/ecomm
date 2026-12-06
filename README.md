@@ -118,4 +118,6 @@ ecomm/
 
 ## Author
 
+Built as a student project to practice PHP and MySQL.
+
 **Aradhana**: [GitHub](https://github.com/AradhanaKancharla)
